@@ -54,7 +54,7 @@ contract EventTicketingPlatform {
     constructor() {
         owner = msg.sender;
     }
-
+// functions 
     function purchaseTicket(
         uint256 _ticketId,
         string calldata _eventName,
